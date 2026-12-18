@@ -24,6 +24,10 @@ v-card.home-page-root(
           br
           | 認証、設定、テーマ切り替え、レスポンシブCSS、PHPバックエンド基盤を標準搭載。
 
+        //- [COIN] ここからコイン表示（コメントアウトで無効化）
+        CoinPanel
+        v-btn(text @click="$router.push('/coin')") コインページへ
+        //- [COIN] ここまで
         .hero-actions.mt-6
           v-btn.mx-2.my-1(
             size="large"
